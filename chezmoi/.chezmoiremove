@@ -1,0 +1,3 @@
+{{ if ne .chezmoi.os "windows" -}}
+.config/zsh/plugins/aliases.plugin.zsh
+{{ end -}}
